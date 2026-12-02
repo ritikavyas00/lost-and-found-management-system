@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lost and Found System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Lost and Found Management System</h1>
+
+    <h2>Report Lost or Found Item</h2>
+
+    <form id="itemForm">
+        <input type="text" id="itemName" placeholder="Enter Item Name" required>
+
+        <input type="text" id="description" placeholder="Enter Description" required>
+        <input type="text" id="category" placeholder="Enter Category">
+
+<input type="tel" id="contact" placeholder="Enter Contact Number">
+
+        <select id="status">
+            <option value="Lost">Lost</option>
+            <option value="Found">Found</option>
+        </select>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <h2>Items List</h2>
+    <div id="itemsList"></div>
+    <input type="text" id="searchItem" placeholder="Search Item">
+
+<button onclick="searchItems()">Search</button>
+
+<button onclick="displayItems()">Show All Items</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
